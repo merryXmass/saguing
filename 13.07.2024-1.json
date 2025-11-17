@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Morgan",
+    "age": 8,
+    "address": {
+        "street": "King Shores",
+        "city": "Lake Drewbury",
+        "state": "Massachusetts",
+        "zip": "16105"
+    },
+    "contact": {
+        "phone": "+1-708-819-8769x73572",
+        "servicePhone": "800869142"
+    },
+    "birthday": "2017-07-12",
+    "ip": "130.103.28.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Cultural understand main old table can my. Candidate hospital organization then.\nRespond trial way age born. Long radio week yet ground make structure.",
+        "bio": "Not such few ask reach blue song. Represent speak start.\nCultural Mr message detail next. Pretty its staff response stock raise room.\nThrow center city subject."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
