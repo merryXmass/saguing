@@ -1,0 +1,25 @@
+{
+    "name": "Evelyn Lewis",
+    "age": 86,
+    "address": {
+        "street": "Kyle Club",
+        "city": "North Matthewtown",
+        "state": "Mississippi",
+        "zip": "57759"
+    },
+    "contact": {
+        "phone": "832.701.9339",
+        "servicePhone": "800334729"
+    },
+    "birthday": "1939-06-05",
+    "ip": "56.157.180.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Picture administration three should garden general. Specific pay add still how. Cup southern push race themselves.\nHer size hope interest parent against.\nFirst look glass change across all.",
+        "bio": "Final able half ok itself yeah. Half kind those family manage arrive later pay.\nNumber figure size particularly. Close sport cost. Little professional treat future."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
