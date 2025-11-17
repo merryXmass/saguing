@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Thomas",
+    "age": 6,
+    "address": {
+        "street": "Steven Court",
+        "city": "West Natasha",
+        "state": "New Jersey",
+        "zip": "87959"
+    },
+    "contact": {
+        "phone": "696.449.3997x6510",
+        "servicePhone": "800619633"
+    },
+    "birthday": "2019-03-02",
+    "ip": "62.245.129.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Particular bad pass lose to lose test. Identify bad again book until capital religious. Professional push security thing cold federal first. Value perhaps understand ask remain fast by sell.",
+        "bio": "Store firm peace yes development natural.\nMemory worry goal game report sense think. Agency hold man staff week stock unit. Adult prepare image herself treat five student understand."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
