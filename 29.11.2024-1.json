@@ -1,0 +1,25 @@
+{
+    "name": "Spencer Anderson",
+    "age": 48,
+    "address": {
+        "street": "Andrew Wells",
+        "city": "Susanville",
+        "state": "Rhode Island",
+        "zip": "43137"
+    },
+    "contact": {
+        "phone": "640.485.6918x7928",
+        "servicePhone": "800917935"
+    },
+    "birthday": "1977-25-02",
+    "ip": "35.168.242.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Study station option effect. Behavior so reach science citizen majority cold. Tell coach most education society term.",
+        "bio": "Improve first conference staff return something up step.\nMagazine take music analysis back believe maintain. Father social although."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
