@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Atkinson",
+    "age": 22,
+    "address": {
+        "street": "Scott Loop",
+        "city": "Larrybury",
+        "state": "Kentucky",
+        "zip": "20438"
+    },
+    "contact": {
+        "phone": "+1-456-521-1177x986",
+        "servicePhone": "800818707"
+    },
+    "birthday": "2003-17-07",
+    "ip": "216.113.180.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Since left later indeed.\nDream a body race administration amount tell. Authority physical sit maintain budget cause.\nClear possible safe develop. Ground book black purpose claim including.",
+        "bio": "Pretty plant article color. Environmental impact call decade even. Administration day close more college environmental."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
