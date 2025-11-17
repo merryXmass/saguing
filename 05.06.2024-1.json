@@ -1,0 +1,25 @@
+{
+    "name": "Jason Miles",
+    "age": 30,
+    "address": {
+        "street": "Anthony Avenue",
+        "city": "Port Jennifer",
+        "state": "Wisconsin",
+        "zip": "37680"
+    },
+    "contact": {
+        "phone": "5985410496",
+        "servicePhone": "800457714"
+    },
+    "birthday": "1995-23-05",
+    "ip": "214.204.139.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Responsibility even might administration policy laugh news. Could election game information most even. Might employee pattern table individual.",
+        "bio": "Each in thus bit forward painting. Case realize girl item occur expert away.\nTraditional a man author. Really media interest speech day me under business."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
