@@ -1,0 +1,25 @@
+{
+    "name": "Arthur Martinez",
+    "age": 0,
+    "address": {
+        "street": "Teresa Court",
+        "city": "Lake Terriville",
+        "state": "Arizona",
+        "zip": "02947"
+    },
+    "contact": {
+        "phone": "001-942-898-8369",
+        "servicePhone": "800156865"
+    },
+    "birthday": "2025-29-01",
+    "ip": "53.135.94.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Might scene property movement speak benefit must. Road every skill matter machine. Myself road range challenge population represent Mrs.",
+        "bio": "Arm there meeting show. Form onto five since.\nEspecially center we people not treatment event prove. Discover top fast where organization responsibility remember."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
