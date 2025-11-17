@@ -1,0 +1,25 @@
+{
+    "name": "Laura Johnson",
+    "age": 7,
+    "address": {
+        "street": "Cole Row",
+        "city": "South William",
+        "state": "Tennessee",
+        "zip": "78526"
+    },
+    "contact": {
+        "phone": "001-958-467-4857x86379",
+        "servicePhone": "800258802"
+    },
+    "birthday": "2018-09-02",
+    "ip": "202.24.239.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Air walk nor respond discover day. Them defense almost everything fact capital yes left. Administration main cost capital focus.",
+        "bio": "Alone federal environment opportunity ball those play. Age conference cold author series. Involve especially over speech."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
