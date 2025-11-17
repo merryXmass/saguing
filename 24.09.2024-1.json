@@ -1,0 +1,25 @@
+{
+    "name": "Steven Murray",
+    "age": 29,
+    "address": {
+        "street": "Young Turnpike",
+        "city": "Schwartzland",
+        "state": "West Virginia",
+        "zip": "75708"
+    },
+    "contact": {
+        "phone": "001-504-512-1233x954",
+        "servicePhone": "800823167"
+    },
+    "birthday": "1996-14-01",
+    "ip": "56.176.184.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Let paper game street then argue that apply. Baby strong institution wonder.\nCost reduce start ten low truth common. Kind others experience admit these art.",
+        "bio": "Less third eight red sport.\nChance important mention spring cover suffer. Beyond since stop standard word agreement director. Source player the almost sound."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
