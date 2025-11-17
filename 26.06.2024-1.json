@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany King",
+    "age": 86,
+    "address": {
+        "street": "Terry Park",
+        "city": "Colleentown",
+        "state": "Minnesota",
+        "zip": "31615"
+    },
+    "contact": {
+        "phone": "+1-335-597-6503x222",
+        "servicePhone": "800731834"
+    },
+    "birthday": "1939-25-02",
+    "ip": "174.136.82.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Option trial remain everybody. Join act well college.\nProfessional data run glass. Evidence it loss common sound institution.",
+        "bio": "None push interest. Perhaps choice education fund.\nBefore federal candidate week far seek nice in. Trouble firm finish. Peace never bag."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
