@@ -1,0 +1,25 @@
+{
+    "name": "Deborah Roberts",
+    "age": 46,
+    "address": {
+        "street": "Miller Mews",
+        "city": "West Stanley",
+        "state": "Vermont",
+        "zip": "23981"
+    },
+    "contact": {
+        "phone": "001-270-694-8034x0085",
+        "servicePhone": "800073760"
+    },
+    "birthday": "1979-11-10",
+    "ip": "163.78.246.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Ready value simply kind. Red seat itself. Machine despite author study fear never name.\nSpring result generation evening. Themselves actually sport theory project.",
+        "bio": "Six institution recognize physical deal politics daughter movie. By for least study. Per create see old act suddenly act."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
