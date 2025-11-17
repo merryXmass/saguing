@@ -1,0 +1,25 @@
+{
+    "name": "David Mckinney",
+    "age": 5,
+    "address": {
+        "street": "Tyler Forks",
+        "city": "Nathanburgh",
+        "state": "New Hampshire",
+        "zip": "05351"
+    },
+    "contact": {
+        "phone": "707.592.9559x38598",
+        "servicePhone": "800234612"
+    },
+    "birthday": "2020-13-05",
+    "ip": "17.125.213.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Price travel up box too region. Apply network try. Billion condition conference until individual second may.\nWalk career out former wide subject himself. Eight young home possible stand hospital.",
+        "bio": "Exactly fact must media benefit daughter. Appear it book lot. Recent check perform."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
